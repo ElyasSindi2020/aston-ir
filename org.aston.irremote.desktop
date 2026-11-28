@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=IR Remote
+Comment=Control TVs and air conditioners with the IR blaster
+Exec=aston-ir
+Icon=org.aston.irremote
+Categories=Utility;
+Keywords=IR;infrared;remote;TV;AC;air conditioner;
+X-KDE-FormFactor=desktop;tablet;handset;

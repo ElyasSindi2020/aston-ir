@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.aston.irremote</id>
+  <name>IR Remote</name>
+  <summary>Control TVs and air conditioners with the phone's IR blaster</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description>
+    <p>Finds the right remote for a TV, air conditioner or other device from the
+    Flipper-IRDB code database with a short pairing wizard, and sends the codes
+    through a LIRC IR transmitter (/dev/lirc0). Air conditioners get a full-state
+    remote (temperature, mode, fan) with Midea and Coolix encoders.</p>
+  </description>
+  <launchable type="desktop-id">org.aston.irremote.desktop</launchable>
+  <url type="homepage">https://github.com/ElyasSindi2020/aston-ir</url>
+  <developer id="io.github.elyassindi2020"><name>Elyas Sindi</name></developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.7.0" date="2026-11-28"/>
+  </releases>
+</component>
